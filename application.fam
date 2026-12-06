@@ -1,0 +1,16 @@
+App(
+    appid="wifi_signal_finder",
+    name="Wi-Fi Signal Finder",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="wifi_signal_finder_app",
+    requires=[
+        "gui",
+        "furi_hal",
+    ],
+    stack_size=4 * 1024,
+    fap_icon="wifi_signal_finder.png",
+    fap_category="GPIO",
+    fap_version="1.1",
+    fap_description="Live UART Wi-Fi signal strength finder with HOT/COLD trends, peak tracking, and sparkline",
+    fap_author="Community",
+)

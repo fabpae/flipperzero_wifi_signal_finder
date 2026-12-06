@@ -1,0 +1,7 @@
+.vscode/
+build/
+*.fap
+*.o
+*.d
+.DS_Store
+Thumbs.db
