@@ -2,7 +2,7 @@
 
 ![Wi-Fi Signal Finder Logo](assets/wifi_signal_finder_logo.png)
 
-A live directional Wi-Fi signal strength finder for **Flipper Zero** paired with an external **ESP32 / Marauder Wi-Fi Devboard** over USART (`115200` baud). Designed for walking toward or around an access point while observing real-time `HOT` / `COLD` / `HOLD` signal deltas, peak RSSI (`Pk`), radar pulse feedback, vibration alerts, and a rolling sparkline graph[cite: 5, 8].
+A live directional Wi-Fi signal strength finder for **Flipper Zero** paired with an external **ESP32 / Marauder Wi-Fi Devboard** over USART (`115200` baud). Designed for walking toward or around an access point while observing real-time `HOT` / `COLD` / `HOLD` signal deltas, peak RSSI (`Pk`), radar pulse feedback, vibration alerts, and a rolling sparkline graph.
 
 ![Finder Live View](assets/finder-live.png)
 
@@ -90,8 +90,10 @@ This project is intended **strictly for research, educational purposes, and anal
 - **Long OK:** Reset `Pk` and trend state for the currently viewed AP
 - **Back:** Return to Main Menu
 
-## Building with `ufbt`
+## Installation & Building with `ufbt`
 
-```bash
-ufbt update
-ufbt
+### Quick Install (Prebuilt `.fap`)
+Download `wifi_signal_finder.fap` from this repository and copy it onto your Flipper Zero SD card under:
+
+```text
+SD Card/apps/GPIO/wifi_signal_finder.fap
