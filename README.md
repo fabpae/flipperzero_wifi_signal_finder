@@ -19,6 +19,24 @@ A live directional Wi-Fi signal strength finder for **Flipper Zero** paired with
 
 - **Connection:** Flipper Zero USART (`TX` / `RX` / `GND`) connected to the ESP32 Wi-Fi Devboard at **115200 bps**.
 - **Commands Sent:** `scanap` and `stopscan` (`\r\n`).
-- **Expected Serial Lines:** Lines containing `RSSI:`, `Ch:`, `BSSID:`, and `ESSID:` (or `SSID:`), for example:
-  ```text
-  RSSI:-88 Ch:1 BSSID:AA:BB:CC:DD:EE:FF ESSID:WLAN-UB6UK4
+- **Expected Serial Lines:** Parses serial output containing `RSSI:`, `Ch:`, `BSSID:`, and `ESSID:` (or `SSID:`).
+
+## Controls
+
+### Main Menu
+- **Up / Down:** Move selection
+- **Left / Right:** Toggle inline options (`Scan`: `ap` / `stop`, `Alert`: `vib` / `off`)
+- **OK:** Open `List`, `Select`, `Info`, or `Finder`, apply `Scan` option, toggle `Alert`, or run `Reset`
+- **Back:** Exit app
+
+### Finder View
+- **Up / Down:** Switch between `[1]` and `[2]` (when two APs are selected) or cycle `#n/N` (when none are selected)
+- **Left / Right:** Pause (`PAUS`) or resume (`SCAN`) scanning
+- **Long OK:** Reset `Pk` and trend state for the currently viewed AP
+- **Back:** Return to Main Menu
+
+## Building with `ufbt`
+
+```bash
+ufbt update
+ufbt
